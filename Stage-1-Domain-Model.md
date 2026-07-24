@@ -276,3 +276,20 @@ Relationship entities use composite primary keys:
 workspace_memberships (workspace_id, user_id)
 channel_memberships   (channel_id, user_id)
 ```
+
+## Database model
+
+```text
+auth.users
+    │
+    │ 1:1
+    ▼
+profiles
+    │
+    │ 1:N
+    ▼
+workspace_memberships
+    ▲
+    │ N:1
+workspaces
+```
